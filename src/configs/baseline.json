@@ -1,0 +1,23 @@
+{
+    "name": "baseline",
+    "dataset": "mnist",
+    "epochs": 20,
+    "warmup_epochs": 5,
+    "batch_size": 64,
+    "lr": 5e-4,
+    "n_classes": 10,
+    "n_workers": 0,
+    "image_size": 28,
+    "patch_size": 4,
+    "n_channels": 1,
+    "embed_dim": 64,
+    "n_attention_heads": 4,
+    "forward_mul": 2,
+    "n_layers": 6,
+    "dropout": 0.1,
+    "use_torch_transformer_layers": false,
+    "load_model": false,
+    "data_path": "./data",
+    "model_path": "./model",
+    "output_path": "./outputs"
+}

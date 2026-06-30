@@ -1,0 +1,16 @@
+{
+    "name": "cnn_baseline",
+    "model_type": "cnn",
+    "dataset": "cifar10",
+    "epochs": 50,
+    "warmup_epochs": 5,
+    "batch_size": 128,
+    "lr": 1e-3,
+    "n_classes": 10,
+    "n_workers": 0,
+    "image_size": 32,
+    "n_channels": 3,
+    "data_path": "./data",
+    "model_path": "./model",
+    "output_path": "./outputs"
+}
